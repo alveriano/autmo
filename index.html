@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Autmo | Automações com IA</title>
-<meta name="description" content="Sistemas e automações com IA para empresas que fazem o mesmo trabalho todo dia. Teste grátis o sistema para ar-condicionado.">
+<meta name="description" content="Sistemas e automações com IA para empresas que fazem o mesmo trabalho todo dia. Teste grátis os sistemas para ar-condicionado e assistência técnica.">
 <meta property="og:title" content="Você repete. A Autmo automatiza.">
 <meta property="og:description" content="Sistemas e automações com IA para a sua empresa.">
 <meta property="og:image" content="https://alveriano.github.io/autmo/img/compartilhar.png">
@@ -14,7 +14,7 @@
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 200'%3E%3Crect width='200' height='200'/%3E%3Cpath d='M92 42H116L74 158H40ZM121 56L160 158H126L104 100Z' fill='%23fff'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400..700&display=swap">
-<link rel="stylesheet" href="estilo.css">
+<link rel="stylesheet" href="estilo.css?v=2">
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
@@ -62,7 +62,7 @@
     <div class="cab"><h2>Sistema para ar&#8209;condicionado</h2>
     <p>Um pedido entra e o sistema leva até o pagamento. Cada pessoa vê só a parte dela.</p></div>
     <div class="fluxo" id="fluxo">
-      <div class="trilho" role="tablist" aria-label="Etapas do sistema">
+      <div class="trilho" role="tablist" aria-label="Etapas do sistema para ar-condicionado">
         <button role="tab" id="t0" aria-controls="palco" aria-selected="true"><b>Orçamento</b><span>Atendimento</span></button>
         <button role="tab" id="t1" aria-controls="palco" aria-selected="false" tabindex="-1"><b>Aprovação</b><span>Cliente</span></button>
         <button role="tab" id="t2" aria-controls="palco" aria-selected="false" tabindex="-1"><b>Agenda</b><span>Atendimento</span></button>
@@ -82,12 +82,36 @@
   </div>
 </section>
 
+<section class="claro" id="assistencia">
+  <div class="faixa">
+    <div class="cab"><h2>Sistema para assistência técnica</h2>
+    <p>O aparelho entra e o sistema acompanha até a entrega. O cliente sabe em que pé está sem precisar ligar.</p></div>
+    <div class="fluxo">
+      <div class="trilho" role="tablist" aria-label="Etapas do sistema para assistência técnica">
+        <button role="tab" id="a0" aria-controls="palco2" aria-selected="true"><b>Entrada</b><span>Atendimento</span></button>
+        <button role="tab" id="a1" aria-controls="palco2" aria-selected="false" tabindex="-1"><b>Orçamento</b><span>Cliente</span></button>
+        <button role="tab" id="a2" aria-controls="palco2" aria-selected="false" tabindex="-1"><b>Conserto</b><span>Técnico</span></button>
+        <button role="tab" id="a3" aria-controls="palco2" aria-selected="false" tabindex="-1"><b>Venda</b><span>Balcão</span></button>
+        <button role="tab" id="a4" aria-controls="palco2" aria-selected="false" tabindex="-1"><b>Resultado</b><span>Dono</span></button>
+      </div>
+      <div class="palco" id="palco2" role="tabpanel" aria-labelledby="a0" tabindex="0">
+        <figure class="on"><img src="img/assistencia-entrada.webp" width="1800" height="1125" loading="lazy" alt="Quadro com os aparelhos separados por etapa, de recebido a pronto"><figcaption>Cada aparelho entra com defeito, acessórios e fotos. O quadro mostra em que etapa ele está.</figcaption></figure>
+        <figure class="cel"><img src="img/assistencia-orcamento.webp" width="760" height="1648" loading="lazy" alt="Orçamento de R$ 500,00 aberto no celular do cliente"><figcaption>O cliente recebe um link, vê o que o técnico encontrou e responde ao orçamento pelo celular.</figcaption></figure>
+        <figure class="cel"><img src="img/assistencia-conserto.webp" width="760" height="1648" loading="lazy" alt="Ficha de um iPhone 11 em conserto no celular do técnico"><figcaption>O técnico abre a ficha no celular, vê o defeito e marca quando o aparelho fica pronto.</figcaption></figure>
+        <figure><img src="img/assistencia-venda.webp" width="1800" height="1125" loading="lazy" alt="Venda no balcão com películas e capa, total de R$ 80,00"><figcaption>Capa, película e carregador saem pelo balcão. O estoque baixa e o valor entra no caixa.</figcaption></figure>
+        <figure><img src="img/assistencia-painel.webp" width="1800" height="1125" loading="lazy" alt="Painel do dono com aparelhos por etapa, valores e clientes para avisar"><figcaption>O dono vê quanto entrou no mês, o que passou da previsão e quem falta avisar.</figcaption></figure>
+      </div>
+    </div>
+    <div class="fecha"><p>Também cuida de caixa do dia, compra de peças, etiqueta com QR, garantia e comissão dos técnicos. As telas usam dados de exemplo.</p>
+    <a class="bt bt-e" href="https://alveriano.github.io/demonstracao-assistencia/" target="_blank" rel="noopener">Testar este sistema grátis</a></div>
+  </div>
+</section>
+
 <!-- PRÓXIMOS SISTEMAS: para incluir outro, copie um <li> inteiro. -->
 <section class="escuro" id="proximos">
   <div class="faixa">
-    <div class="cab"><h2>Os próximos sistemas</h2><p>O de assistência técnica já dá para testar. Os outros estão no plano: se um deles serve para você, avise e ele passa na frente.</p></div>
+    <div class="cab"><h2>Os próximos sistemas</h2><p>Já estão no plano. Se um deles serve para você, avise e ele passa na frente.</p></div>
     <ul class="lista">
-      <li><h3>Assistência técnica</h3><ol><li>Aparelho entra</li><li>Cliente aprova pelo link</li><li>Conserto entregue</li></ol><a href="https://alveriano.github.io/demonstracao-assistencia/" target="_blank" rel="noopener">Testar grátis</a></li>
       <li><h3>Cobrança automática</h3><ol><li>Conta perto de vencer</li><li>Cliente é lembrado</li><li>Pagamento registrado</li></ol><a href="#contato" data-quero="Cobrança automática">Quero este</a></li>
       <li><h3>Agenda com horário marcado</h3><ol><li>Cliente escolhe a hora</li><li>Recebe o lembrete</li><li>Confirma presença</li></ol><a href="#contato" data-quero="Agenda com horário marcado">Quero este</a></li>
       <li class="seu"><h3>O sistema da sua empresa</h3><ol><li>Você conta a rotina</li><li>A Autmo monta</li><li>A tarefa anda sozinha</li></ol><a href="#contato" data-quero="Um sistema para a minha empresa">Quero este</a></li>
@@ -144,5 +168,5 @@
   <svg class="gigante" role="img" aria-label="Autmo"><use href="#nome"/></svg>
   <div class="pe"><p>Automações com IA. Ponta Grossa, Paraná.</p><nav aria-label="Rodapé"><a href="#sobre">A Autmo</a><a href="#sistemas">Sistemas</a><a href="#proximos">Próximos</a><a href="#duvidas">Dúvidas</a><a href="#contato">Contato</a></nav></div>
 </div></footer>
-<script src="config.js"></script><script src="portal.js"></script><script src="site.js"></script>
+<script src="config.js"></script><script src="portal.js"></script><script src="site.js?v=2"></script>
 </body></html>

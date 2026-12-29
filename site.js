@@ -4,7 +4,7 @@ const calmo=matchMedia('(prefers-reduced-motion:reduce)').matches;
 const topo=$('.topo'),rola=()=>topo.classList.toggle('solido',scrollY>40);addEventListener('scroll',rola,{passive:true});rola();
 
 // Etapas do sistema: avançam sozinhas até a pessoa escolher uma
-const fluxo=$('#fluxo'),abas=$$('[role=tab]',fluxo),figs=$$('figure',fluxo),palco=$('#palco'),trilho=$('.trilho');let atual=0;
+$$('.fluxo').forEach(fluxo=>{const abas=$$('[role=tab]',fluxo),figs=$$('figure',fluxo),palco=$('.palco',fluxo),trilho=$('.trilho',fluxo);let atual=0;
 function ir(n,foco){atual=(n+abas.length)%abas.length;
   abas.forEach((a,i)=>{a.setAttribute('aria-selected',i===atual);a.tabIndex=i===atual?0:-1;a.classList.toggle('feito',i<atual)});
   figs.forEach((f,i)=>f.classList.toggle('on',i===atual));palco.setAttribute('aria-labelledby',abas[atual].id);
@@ -15,7 +15,7 @@ abas.forEach((a,i)=>{a.onclick=()=>{parar();ir(i)};
   a.onkeydown=e=>{const d={ArrowRight:1,ArrowLeft:-1}[e.key];if(d){e.preventDefault();parar();ir(atual+d,true)}};
   a.addEventListener('animationend',e=>{if(e.animationName==='enche'&&!manual)ir(atual+1)})});
 palco.addEventListener('pointerdown',parar);
-const olho=new IntersectionObserver(([e])=>fluxo.classList.toggle('auto',e.isIntersecting&&!manual),{threshold:.35});olho.observe(fluxo);
+const olho=new IntersectionObserver(([e])=>fluxo.classList.toggle('auto',e.isIntersecting&&!manual),{threshold:.35});olho.observe(fluxo)});
 
 // Pedido pelo WhatsApp
 const form=$('#pedido'),extra=$('#extra'),previa=$('#previa'),aviso=$('#aviso');let quero='';
