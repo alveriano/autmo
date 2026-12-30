@@ -14,9 +14,9 @@
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 200'%3E%3Crect width='200' height='200'/%3E%3Cpath d='M92 42H116L74 158H40ZM121 56L160 158H126L104 100Z' fill='%23fff'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400..700&display=swap">
-<link rel="stylesheet" href="estilo.css?v=5">
+<link rel="stylesheet" href="estilo.css?v=6">
 </head>
-<body>
+<body data-zap="5542998318302">
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
 <symbol id="simbolo" viewBox="40 42 120 116"><path d="M92 42H116L74 158H40ZM121 56L160 158H126L104 100Z" fill="currentColor"/></symbol>
 <symbol id="nome" viewBox="-2 -8 352 74"><g fill="none" stroke="currentColor" stroke-width="11"><path d="M4 60L30 2L56 60M74 0V42Q74 58 90 58H108Q124 58 124 42V0M140 4H194M167 4V60M212 60V6L241 38L270 6V60"/><rect x="290" y="4" width="54" height="54" rx="16"/></g></symbol>
@@ -51,7 +51,7 @@
       <li><a href="ar-condicionado/"><span class="tx"><b>Ar&#8209;condicionado</b><span>Orçamento, agenda dos técnicos e relatório do serviço.</span></span><img src="img/agenda.webp" width="1800" height="1125" alt=""></a></li>
       <li><a href="assistencia-tecnica/"><span class="tx"><b>Assistência técnica</b><span>Aparelhos por etapa, orçamento, venda no balcão e caixa.</span></span><img src="img/assistencia-entrada.webp" width="1800" height="1125" alt=""></a></li>
       <li><a href="cobranca/"><span class="tx"><b>Escola, academia ou mensalidade</b><span>Quem pagou, quem atrasou e a cobrança pronta com Pix.</span></span><img src="img/cobranca-calendario.webp" width="1800" height="1125" alt=""></a></li>
-      <li class="outro"><a href="https://wa.me/5542998318302?text=Ol%C3%A1%2C%20Autmo%21%20Minha%20empresa%20%C3%A9%20de%20outro%20ramo%20e%20quero%20saber%20se%20d%C3%A1%20para%20automatizar%20uma%20tarefa." target="_blank" rel="noopener"><span class="tx"><b>Outro ramo</b><span>Conte pelo WhatsApp o que se repete na sua empresa. A Autmo diz se dá para automatizar.</span></span></a></li>
+      <li class="outro"><a href="https://wa.me/5542998318302?text=Ol%C3%A1%2C%20Autmo%21%20Minha%20empresa%20%C3%A9%20de%20outro%20ramo%20e%20quero%20saber%20se%20d%C3%A1%20para%20automatizar%20uma%20tarefa." data-ramo="outro" target="_blank" rel="noopener"><span class="tx"><b>Outro ramo</b><span>Conte pelo WhatsApp o que se repete na sua empresa. A Autmo diz se dá para automatizar.</span></span></a></li>
     </ul>
   </div>
 </section>
@@ -78,21 +78,8 @@
 
 <section class="claro final" id="contato">
   <div class="faixa duas">
-    <div><h2>O que você não aguenta mais repetir?</h2><p>Marque o que toma o seu tempo. A mensagem sai pronta para o WhatsApp.</p></div>
-    <form id="pedido">
-      <fieldset><legend>Tarefas</legend><div class="fichas">
-        <label><input type="checkbox" name="t" value="responder clientes no WhatsApp"><span>Responder clientes</span></label>
-        <label><input type="checkbox" name="t" value="fazer orçamentos"><span>Fazer orçamentos</span></label>
-        <label><input type="checkbox" name="t" value="marcar horários"><span>Marcar horários</span></label>
-        <label><input type="checkbox" name="t" value="cobrar pagamentos"><span>Cobrar pagamentos</span></label>
-        <label><input type="checkbox" name="t" value="preencher planilhas"><span>Preencher planilhas</span></label>
-        <label><input type="checkbox" name="t" value="editar vídeos"><span>Editar vídeos</span></label>
-      </div></fieldset>
-      <label class="campo" for="extra">Quer contar mais? <textarea id="extra" rows="3" placeholder="Exemplo: todo dia copio os pedidos do WhatsApp para a planilha"></textarea></label>
-      <p class="previa" id="previa" aria-live="polite"></p>
-      <button class="bt bt-e" type="submit">Enviar pelo WhatsApp</button>
-      <p class="aviso" id="aviso" role="status"></p>
-    </form>
+    <div><h2>O que você não aguenta mais repetir?</h2><p>Responda quatro perguntas rápidas. A conversa abre no WhatsApp com tudo escrito.</p></div>
+    <div id="pedido"><a class="bt bt-e" href="https://wa.me/5542998318302?text=Ol%C3%A1%2C%20Autmo%21%20Quero%20conversar%20sobre%20a%20minha%20empresa." target="_blank" rel="noopener">Falar no WhatsApp</a></div>
   </div>
 </section>
 </main>
@@ -101,5 +88,5 @@
   <svg class="gigante" role="img" aria-label="Autmo"><use href="#nome"/></svg>
   <div class="pe"><p>Automações com IA para empresas de todo o Brasil.</p><nav aria-label="Rodapé"><a href="ar-condicionado/">Ar&#8209;condicionado</a><a href="assistencia-tecnica/">Assistência técnica</a><a href="cobranca/">Cobrança mensal</a><a href="a-autmo/">A Autmo</a><a href="./#contato">Contato</a></nav></div>
 </div></footer>
-<script src="config.js"></script><script src="portal.js"></script><script src="site.js?v=5"></script>
+<script src="portal.js"></script><script src="site.js?v=6"></script>
 </body></html>

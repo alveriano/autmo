@@ -75,15 +75,9 @@ summary::-webkit-details-marker{display:none}summary::after{content:"";flex:none
 details p{padding:0 40px 24px 0;color:#c9c9c9;max-width:38em}
 
 .final h2+p{margin-top:22px}
-fieldset{border:0;padding:0}legend{font-weight:700;margin-bottom:14px;padding:0}
-.fichas{display:flex;flex-wrap:wrap;gap:10px}
-.fichas label{position:relative;cursor:pointer}.fichas input{position:absolute;inset:0;opacity:0;width:100%;height:100%;cursor:pointer}
-.fichas span{display:flex;align-items:center;min-height:48px;padding:0 20px;background:#ebebeb;transition:background .15s,color .15s}
-.fichas input:checked+span{background:#000;color:#fff}.fichas input:focus-visible+span{outline:3px solid #000;outline-offset:3px}
-.fichas label:hover span{background:#d9d9d9}.fichas label:hover input:checked+span{background:#000}
 .campo{display:block;font-weight:700;margin:28px 0 0}
 textarea{display:block;width:100%;margin-top:12px;padding:16px;font-weight:400;font-size:17px;line-height:1.5;font-family:inherit;color:#000;background:#fff;border:2px solid #000;border-radius:0;resize:vertical}textarea::placeholder{color:#666;opacity:1}
-.previa{margin:20px 0 24px;color:#4a4a4a;font-size:17px!important;overflow-wrap:anywhere}.aviso{margin-top:14px;font-weight:700}.aviso:empty{display:none}
+
 .rodape .faixa{padding-bottom:36px}.gigante{display:block;width:100%;aspect-ratio:352/74}
 .pe{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px 40px;margin-top:48px;color:#c9c9c9}.pe nav{display:flex;flex-wrap:wrap;gap:4px 24px}.pe a{display:inline-flex;align-items:center;min-height:44px}
 
@@ -146,3 +140,24 @@ textarea{display:block;width:100%;margin-top:12px;padding:16px;font-weight:400;f
 @media(max-width:900px){.abre-s .faixa{grid-template-columns:1fr}.abre-s img{width:150%}}
 @media(max-width:640px){.abre-s .bt-c,.final .bt-e{width:100%}.abre-s img{width:190%}}
 @media(max-width:640px){.reserva{top:12%;height:36%}}
+
+/* Perguntas antes do WhatsApp */
+.barra{display:grid;grid-auto-flow:column;gap:6px}.barra i{height:4px;background:#d4d4d4;transform:skewX(-20deg)}.barra .on{background:#000}
+.final .conta,.conta{margin:14px 0 6px;font-size:15px;color:#4a4a4a}
+.perg{font-size:clamp(26px,2.6vw,36px);line-height:1.08;outline:0}
+.final .dica,.dica{margin-top:8px;font-size:16px;color:#4a4a4a}.dica:empty{display:none}
+.ops{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:20px}
+.op{min-height:60px;padding:12px 20px;text-align:left;font-weight:700;font-size:17px;line-height:1.2;font-family:inherit;color:#000;background:#ebebeb;border:0;cursor:pointer;transition:background .15s,color .15s,transform .12s}
+.op:active{transform:scale(.98)}.op[aria-pressed=true]{background:#000;color:#fff}.op:focus-visible{outline:3px solid #000;outline-offset:3px}
+@media(hover:hover){.op[aria-pressed=false]:hover{background:#d9d9d9}}
+.campo input{display:block;width:100%;min-height:52px;margin-top:10px;padding:0 16px;font-weight:400;font-size:17px;line-height:1.5;font-family:inherit;color:#000;background:#fff;border:2px solid #000;border-radius:0}.campo input::placeholder{color:#666;opacity:1}
+.passo textarea{margin-top:20px}.final .rot,.rot{margin-top:20px;font-weight:700;font-size:16px}
+.final .previa,.previa{margin-top:8px;padding:14px 18px;background:#ebebeb;font-size:17px;line-height:1.45;max-width:none;overflow-wrap:anywhere}
+.pe-f{display:flex;flex-wrap:wrap;align-items:center;gap:12px 24px;margin-top:24px}.pe-f:not(:has(>:not([hidden]))){display:none}.pe-f .bt-l{background:none;color:#000}.bt[hidden]{display:none}.bt:disabled{background:#d4d4d4;color:#5c5c5c;cursor:default}
+.final .fim-f,.fim-f{margin-top:18px;font-size:16px;color:#4a4a4a}.fim-f a{display:inline-flex;align-items:center;min-height:44px;text-underline-offset:5px}
+.caixa{width:min(680px,100% - 32px);max-height:calc(100dvh - 32px);margin:auto;padding:28px clamp(22px,4vw,44px) 26px;border:0;overflow:auto;overscroll-behavior:contain}
+.caixa::backdrop{background:#000c}.preso{overflow:hidden}
+.fechar{display:block;margin:-10px 0 6px auto;min-height:44px;padding:0;background:none;border:0;color:#000;font-weight:700;font-size:16px;line-height:1;font-family:inherit;text-decoration:underline;text-underline-offset:5px;cursor:pointer}
+@media(prefers-reduced-motion:no-preference){.passo{animation:entra .28s cubic-bezier(.16,1,.3,1)}@keyframes entra{from{opacity:0;transform:translateX(18px)}}}
+@media(max-width:640px){.ops{grid-template-columns:1fr;gap:8px;margin-top:16px}.op{min-height:52px}.pe-f .bt-e{width:100%}
+.caixa{width:100%;max-width:none;height:100dvh;max-height:none;margin:0;padding:18px 20px calc(20px + env(safe-area-inset-bottom))}.fechar{margin-top:0}}
