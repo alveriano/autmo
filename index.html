@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Autmo | Automações com IA</title>
-<meta name="description" content="Sistemas e automações com IA para empresas que fazem o mesmo trabalho todo dia. Teste grátis os sistemas para ar-condicionado, assistência técnica e cobrança mensal.">
+<meta name="description" content="Sistemas e automações com IA para ar-condicionado, assistência técnica, cobrança mensal e outros ramos. Escolha o seu negócio e teste grátis.">
 <meta property="og:title" content="Você repete. A Autmo automatiza.">
-<meta property="og:description" content="Sistemas e automações com IA para a sua empresa.">
+<meta property="og:description" content="Sistemas e automações com IA para ar-condicionado, assistência técnica, cobrança mensal e outros ramos. Escolha o seu negócio e teste grátis.">
 <meta property="og:image" content="https://alveriano.github.io/autmo/img/compartilhar.png">
 <meta property="og:url" content="https://alveriano.github.io/autmo/">
 <link rel="canonical" href="https://alveriano.github.io/autmo/">
@@ -14,7 +14,7 @@
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 200'%3E%3Crect width='200' height='200'/%3E%3Cpath d='M92 42H116L74 158H40ZM121 56L160 158H126L104 100Z' fill='%23fff'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400..700&display=swap">
-<link rel="stylesheet" href="estilo.css?v=3">
+<link rel="stylesheet" href="estilo.css?v=4">
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
@@ -24,9 +24,13 @@
 <a class="pular" href="#conteudo">Ir para o conteúdo</a>
 
 <header class="topo">
-  <a class="marca" href="#inicio" aria-label="Autmo, início"><svg class="m-s"><use href="#simbolo"/></svg><svg class="m-n"><use href="#nome"/></svg></a>
-  <nav aria-label="Principal"><a href="#sobre">A Autmo</a><a href="#sistemas">Sistemas</a><a href="#proximos">Próximos</a><a href="#como">Como funciona</a><a href="#duvidas">Dúvidas</a></nav>
-  <a class="bt bt-p" href="#contato">Falar com a Autmo</a>
+  <a class="marca" href="./" aria-label="Autmo, início"><svg class="m-s"><use href="#simbolo"/></svg><svg class="m-n"><use href="#nome"/></svg></a>
+  <button class="abre" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+  <nav id="menu" aria-label="Principal">
+    <details class="sub"><summary>Sistemas</summary><div><a href="ar-condicionado/">Ar&#8209;condicionado</a><a href="assistencia-tecnica/">Assistência técnica</a><a href="cobranca/">Cobrança mensal</a><a href="./#sistemas">Ver todos</a></div></details>
+    <a href="a-autmo/">A Autmo</a><a href="./#como">Como funciona</a>
+    <a class="bt bt-p" href="https://wa.me/5542998318302?text=Ol%C3%A1%2C%20Autmo%21%20Quero%20conversar%20sobre%20a%20minha%20empresa." target="_blank" rel="noopener">Falar no WhatsApp</a>
+  </nav>
 </header>
 
 <main id="conteudo">
@@ -36,110 +40,28 @@
   <div class="hero-t">
     <h1>Você repete.<br>A Autmo<br>automatiza.</h1>
     <p>Sistemas e automações com IA para empresas que fazem o mesmo trabalho todo dia.</p>
-    <div class="acoes"><a class="bt bt-c" href="https://alveriano.github.io/demonstracao-climatizacao/" target="_blank" rel="noopener">Testar um sistema grátis</a><a class="bt bt-l" href="#sistemas">Ver como ele funciona</a></div>
-  </div>
-</section>
-
-<section class="escuro" id="sobre">
-  <div class="faixa">
-    <div class="sobre">
-      <h2>A Autmo cuida do trabalho que se repete</h2>
-      <div><p>A Autmo é de Ponta Grossa, no Paraná, e cria automações com inteligência artificial para empresas pequenas. Muita gente passa o dia respondendo mensagem, preenchendo planilha e lembrando cliente de pagar, e sobra pouco tempo para atender e vender.</p>
-      <p>Antes de montar, a Autmo procura entender como o seu ramo trabalha. Foi assim com o ar&#8209;condicionado: primeiro veio a pesquisa sobre as dificuldades de quem instala, depois o sistema.</p>
-      <p>Você não precisa entender de tecnologia. A conversa é em português simples, e se não valer a pena automatizar, a Autmo avisa.</p></div>
-    </div>
-    <ul class="troca">
-      <li><h3>WhatsApp</h3><p class="antes"><b>Hoje</b>Responder a mesma pergunta o dia inteiro.</p><p class="depois"><b>Com a Autmo</b>A IA responde na hora e chama você quando o assunto pede uma pessoa.</p></li>
-      <li><h3>Planilhas</h3><p class="antes"><b>Hoje</b>Copiar dados de um lugar para outro e procurar erro.</p><p class="depois"><b>Com a Autmo</b>Os dados entram sozinhos, e o resumo fica pronto para você ler.</p></li>
-      <li><h3>Sistemas</h3><p class="antes"><b>Hoje</b>Orçamento no papel, agenda na cabeça, cobrança esquecida.</p><p class="depois"><b>Com a Autmo</b>Tudo em um lugar só, e cada pessoa vê a parte dela.</p></li>
-      <li><h3>Vídeos</h3><p class="antes"><b>Hoje</b>Passar horas cortando e escrevendo legenda.</p><p class="depois"><b>Com a Autmo</b>O vídeo sai cortado, com legenda e pronto para postar.</p></li>
-    </ul>
+    <div class="acoes"><a class="bt bt-c" href="#sistemas">Escolher meu negócio</a><a class="bt bt-l" href="#contato">Falar com a Autmo</a></div>
   </div>
 </section>
 
 <section class="claro" id="sistemas">
   <div class="faixa">
-    <div class="cab"><h2>Sistema para ar&#8209;condicionado</h2>
-    <p>Um pedido entra e o sistema leva até o pagamento. Cada pessoa vê só a parte dela.</p></div>
-    <div class="fluxo" id="fluxo">
-      <div class="trilho" role="tablist" aria-label="Etapas do sistema para ar-condicionado">
-        <button role="tab" id="t0" aria-controls="palco" aria-selected="true"><b>Orçamento</b><span>Atendimento</span></button>
-        <button role="tab" id="t1" aria-controls="palco" aria-selected="false" tabindex="-1"><b>Aprovação</b><span>Cliente</span></button>
-        <button role="tab" id="t2" aria-controls="palco" aria-selected="false" tabindex="-1"><b>Agenda</b><span>Atendimento</span></button>
-        <button role="tab" id="t3" aria-controls="palco" aria-selected="false" tabindex="-1"><b>Serviço</b><span>Técnico</span></button>
-        <button role="tab" id="t4" aria-controls="palco" aria-selected="false" tabindex="-1"><b>Resultado</b><span>Dono</span></button>
-      </div>
-      <div class="palco" id="palco" role="tabpanel" aria-labelledby="t0" tabindex="0">
-        <figure class="on"><img src="img/orcamento.webp" width="1800" height="1125" alt="Tela de orçamento com itens, entrada, parcelas e total de R$ 830,00"><figcaption>O orçamento sai com itens, entrada e parcelas. O sistema calcula o total e a margem.</figcaption></figure>
-        <figure class="cel pe-tela"><img src="img/aprovacao.webp" width="760" height="1170" loading="lazy" alt="Orçamento aberto no celular do cliente, com botão para aprovar"><figcaption>O cliente recebe um link, confere os valores e aprova pelo celular, sem instalar nada.</figcaption></figure>
-        <figure><img src="img/agenda.webp" width="1800" height="1125" loading="lazy" alt="Agenda da semana com os serviços de cada técnico"><figcaption>O serviço aprovado vai para a fila. Você escolhe o dia e o técnico.</figcaption></figure>
-        <figure class="cel"><img src="img/tecnico.webp" width="760" height="1648" loading="lazy" alt="Serviço concluído no celular do técnico, com as verificações marcadas"><figcaption>O técnico marca o que verificou, tira fotos e colhe a assinatura. O relatório em PDF fica pronto.</figcaption></figure>
-        <figure><img src="img/painel.webp" width="1800" height="1125" loading="lazy" alt="Painel do dono com valores a receber, visitas do dia e gráfico de entradas e saídas"><figcaption>O dono abre o painel e vê o que falta receber, as visitas de hoje e quem espera retorno.</figcaption></figure>
-      </div>
-    </div>
-    <div class="fecha"><p>Também cuida de preventivas, garantia, estoque, contas a pagar e relatórios. As telas usam dados de exemplo.</p>
-    <a class="bt bt-e" href="https://alveriano.github.io/demonstracao-climatizacao/" target="_blank" rel="noopener">Testar este sistema grátis</a></div>
-  </div>
-</section>
-
-<section class="claro" id="assistencia">
-  <div class="faixa">
-    <div class="cab"><h2>Sistema para assistência técnica</h2>
-    <p>O aparelho entra e o sistema acompanha até a entrega. O cliente sabe em que pé está sem precisar ligar.</p></div>
-    <div class="fluxo">
-      <div class="trilho" role="tablist" aria-label="Etapas do sistema para assistência técnica">
-        <button role="tab" id="a0" aria-controls="palco2" aria-selected="true"><b>Entrada</b><span>Atendimento</span></button>
-        <button role="tab" id="a1" aria-controls="palco2" aria-selected="false" tabindex="-1"><b>Orçamento</b><span>Cliente</span></button>
-        <button role="tab" id="a2" aria-controls="palco2" aria-selected="false" tabindex="-1"><b>Conserto</b><span>Técnico</span></button>
-        <button role="tab" id="a3" aria-controls="palco2" aria-selected="false" tabindex="-1"><b>Venda</b><span>Balcão</span></button>
-        <button role="tab" id="a4" aria-controls="palco2" aria-selected="false" tabindex="-1"><b>Resultado</b><span>Dono</span></button>
-      </div>
-      <div class="palco" id="palco2" role="tabpanel" aria-labelledby="a0" tabindex="0">
-        <figure class="on"><img src="img/assistencia-entrada.webp" width="1800" height="1125" loading="lazy" alt="Quadro com os aparelhos separados por etapa, de recebido a pronto"><figcaption>Cada aparelho entra com defeito, acessórios e fotos. O quadro mostra em que etapa ele está.</figcaption></figure>
-        <figure class="cel"><img src="img/assistencia-orcamento.webp" width="760" height="1648" loading="lazy" alt="Orçamento de R$ 500,00 aberto no celular do cliente"><figcaption>O cliente recebe um link, vê o que o técnico encontrou e responde ao orçamento pelo celular.</figcaption></figure>
-        <figure class="cel"><img src="img/assistencia-conserto.webp" width="760" height="1648" loading="lazy" alt="Ficha de um iPhone 11 em conserto no celular do técnico"><figcaption>O técnico abre a ficha no celular, vê o defeito e marca quando o aparelho fica pronto.</figcaption></figure>
-        <figure><img src="img/assistencia-venda.webp" width="1800" height="1125" loading="lazy" alt="Venda no balcão com películas e capa, total de R$ 80,00"><figcaption>Capa, película e carregador saem pelo balcão. O estoque baixa e o valor entra no caixa.</figcaption></figure>
-        <figure><img src="img/assistencia-painel.webp" width="1800" height="1125" loading="lazy" alt="Painel do dono com aparelhos por etapa, valores e clientes para avisar"><figcaption>O dono vê quanto entrou no mês, o que passou da previsão e quem falta avisar.</figcaption></figure>
-      </div>
-    </div>
-    <div class="fecha"><p>Também cuida de caixa do dia, compra de peças, etiqueta com QR, garantia e comissão dos técnicos. As telas usam dados de exemplo.</p>
-    <a class="bt bt-e" href="https://alveriano.github.io/demonstracao-assistencia/" target="_blank" rel="noopener">Testar este sistema grátis</a></div>
-  </div>
-</section>
-
-<section class="claro" id="cobranca">
-  <div class="faixa">
-    <div class="cab"><h2>Sistema de cobrança mensal</h2>
-    <p>Para escolas, academias e quem recebe todo mês. Ele mostra quem cobrar hoje e deixa a mensagem pronta.</p></div>
-    <div class="fluxo">
-      <div class="trilho" role="tablist" aria-label="Etapas do sistema de cobrança mensal">
-        <button role="tab" id="c0" aria-controls="palco3" aria-selected="true"><b>Calendário</b><span>Dono</span></button>
-        <button role="tab" id="c1" aria-controls="palco3" aria-selected="false" tabindex="-1"><b>Mensagem</b><span>Atendimento</span></button>
-        <button role="tab" id="c2" aria-controls="palco3" aria-selected="false" tabindex="-1"><b>Pix</b><span>Cliente</span></button>
-        <button role="tab" id="c3" aria-controls="palco3" aria-selected="false" tabindex="-1"><b>Pagamento</b><span>Atendimento</span></button>
-        <button role="tab" id="c4" aria-controls="palco3" aria-selected="false" tabindex="-1"><b>Resultado</b><span>Dono</span></button>
-      </div>
-      <div class="palco" id="palco3" role="tabpanel" aria-labelledby="c0" tabindex="0">
-        <figure class="on"><img src="img/cobranca-calendario.webp" width="1800" height="1125" loading="lazy" alt="Calendário do mês com os dias pagos, a receber e atrasados em cores diferentes"><figcaption>O calendário mostra quem pagou, quem vence e quem atrasou. A lista de quem cobrar hoje vem junto.</figcaption></figure>
-        <figure class="cel"><img src="img/cobranca-mensagem.webp" width="760" height="1648" loading="lazy" alt="Mensagem de cobrança pronta no celular, com o valor de R$ 133,12 e o Pix copia e cola"><figcaption>A mensagem abre pronta, com o valor certo e o Pix copia e cola. Você confere e envia pelo WhatsApp.</figcaption></figure>
-        <figure class="cel"><img src="img/cobranca-pix.webp" width="760" height="1648" loading="lazy" alt="Página de cobrança no celular com QR code do Pix e valor de R$ 133,12"><figcaption>O QR code já sai com o valor. O dinheiro cai direto na conta da empresa, sem passar pela Autmo.</figcaption></figure>
-        <figure><img src="img/cobranca-pagamento.webp" width="1800" height="1125" loading="lazy" alt="Janela para registrar um pagamento de R$ 112,90 feito por Pix"><figcaption>Quando o dinheiro cair no banco, é só confirmar. O sistema calcula multa e juros e faz o recibo.</figcaption></figure>
-        <figure><img src="img/cobranca-resultado.webp" width="1800" height="1125" loading="lazy" alt="Relatório com o valor recebido e o que ainda falta receber"><figcaption>O dono acompanha quanto entrou, quanto falta receber e quem está devendo.</figcaption></figure>
-      </div>
-    </div>
-    <div class="fecha"><p>Também cuida de planos, cobranças avulsas, importação de clientes por planilha e acesso separado para a equipe. As telas usam dados de exemplo.</p>
-    <a class="bt bt-e" href="https://alveriano.github.io/demonstracao-cobranca/" target="_blank" rel="noopener">Testar este sistema grátis</a></div>
-  </div>
-</section>
-
-<!-- PRÓXIMOS SISTEMAS: para incluir outro, copie um <li> inteiro. -->
-<section class="escuro" id="proximos">
-  <div class="faixa">
-    <div class="cab"><h2>Os próximos sistemas</h2><p>Já estão no plano. Se um deles serve para você, avise e ele passa na frente.</p></div>
-    <ul class="lista">
-      <li><h3>Agenda com horário marcado</h3><ol><li>Cliente escolhe a hora</li><li>Recebe o lembrete</li><li>Confirma presença</li></ol><a href="#contato" data-quero="Agenda com horário marcado">Quero este</a></li>
-      <li class="seu"><h3>O sistema da sua empresa</h3><ol><li>Você conta a rotina</li><li>A Autmo monta</li><li>A tarefa anda sozinha</li></ol><a href="#contato" data-quero="Um sistema para a minha empresa">Quero este</a></li>
+    <div class="cab"><h2>Qual é o seu negócio?</h2><p>Escolha o seu ramo para ver as telas do sistema e testar grátis, sem cadastro.</p></div>
+    <ul class="ramos">
+      <li><a href="ar-condicionado/"><span class="tx"><b>Ar&#8209;condicionado</b><span>Orçamento, agenda dos técnicos e relatório do serviço.</span></span><img src="img/agenda.webp" width="1800" height="1125" alt=""></a></li>
+      <li><a href="assistencia-tecnica/"><span class="tx"><b>Assistência técnica</b><span>Aparelhos por etapa, orçamento, venda no balcão e caixa.</span></span><img src="img/assistencia-entrada.webp" width="1800" height="1125" alt=""></a></li>
+      <li><a href="cobranca/"><span class="tx"><b>Escola, academia ou mensalidade</b><span>Quem pagou, quem atrasou e a cobrança pronta com Pix.</span></span><img src="img/cobranca-calendario.webp" width="1800" height="1125" alt=""></a></li>
+      <li class="outro"><a href="https://wa.me/5542998318302?text=Ol%C3%A1%2C%20Autmo%21%20Minha%20empresa%20%C3%A9%20de%20outro%20ramo%20e%20quero%20saber%20se%20d%C3%A1%20para%20automatizar%20uma%20tarefa." target="_blank" rel="noopener"><span class="tx"><b>Outro ramo</b><span>Conte pelo WhatsApp o que se repete na sua empresa. A Autmo diz se dá para automatizar.</span></span></a></li>
     </ul>
+  </div>
+</section>
+
+<section class="escuro" id="sobre">
+  <div class="faixa sobre">
+    <h2>A Autmo cuida do trabalho que se repete</h2>
+    <div><p>A Autmo é de Ponta Grossa, no Paraná, e cria automações com inteligência artificial para empresas pequenas. O atendimento é feito à distância para todo o Brasil.</p>
+    <p>Você não precisa entender de tecnologia. A conversa é em português simples, e se não valer a pena automatizar, a Autmo avisa.</p>
+    <p><a class="mais" href="a-autmo/">Conhecer a Autmo</a></p></div>
   </div>
 </section>
 
@@ -151,19 +73,6 @@
       <li><h3>Você testa antes</h3><p>O sistema aparece primeiro com dados de exemplo, para você mexer e pedir ajustes.</p></li>
       <li><h3>Entra em uso</h3><p>Sua equipe recebe os acessos e começa a trabalhar nele, no computador e no celular.</p></li>
     </ol>
-  </div>
-</section>
-
-<section class="escuro" id="duvidas">
-  <div class="faixa duas">
-    <h2>Dúvidas comuns</h2>
-    <div>
-      <details open><summary>Preciso instalar alguma coisa?</summary><p>Não. O sistema abre no navegador do computador e do celular.</p></details>
-      <details><summary>O teste grátis pede cadastro?</summary><p>Não. Você abre o link e escolhe se quer ver como dono ou como alguém da equipe. Os dados são inventados e ficam só no seu navegador.</p></details>
-      <details><summary>Todo mundo da equipe vê tudo?</summary><p>Não. No sistema de ar&#8209;condicionado, cada acesso mostra uma parte. O técnico vê as visitas dele, e só o dono vê tudo.</p></details>
-      <details><summary>Minha empresa é de outro ramo. Serve?</summary><p>Se existe uma tarefa que se repete, vale a conversa. A Autmo diz se dá para automatizar antes de montar qualquer coisa.</p></details>
-      <details><summary>Atende fora de Ponta Grossa?</summary><p>Sim. O atendimento é feito à distância para todo o Brasil.</p></details>
-    </div>
   </div>
 </section>
 
@@ -190,7 +99,7 @@
 
 <footer class="escuro rodape"><div class="faixa">
   <svg class="gigante" role="img" aria-label="Autmo"><use href="#nome"/></svg>
-  <div class="pe"><p>Automações com IA. Ponta Grossa, Paraná.</p><nav aria-label="Rodapé"><a href="#sobre">A Autmo</a><a href="#sistemas">Sistemas</a><a href="#proximos">Próximos</a><a href="#duvidas">Dúvidas</a><a href="#contato">Contato</a></nav></div>
+  <div class="pe"><p>Automações com IA. Ponta Grossa, Paraná.</p><nav aria-label="Rodapé"><a href="ar-condicionado/">Ar&#8209;condicionado</a><a href="assistencia-tecnica/">Assistência técnica</a><a href="cobranca/">Cobrança mensal</a><a href="a-autmo/">A Autmo</a><a href="./#contato">Contato</a></nav></div>
 </div></footer>
-<script src="config.js"></script><script src="portal.js"></script><script src="site.js?v=2"></script>
+<script src="config.js"></script><script src="portal.js"></script><script src="site.js?v=4"></script>
 </body></html>

@@ -17,14 +17,25 @@ abas.forEach((a,i)=>{a.onclick=()=>{parar();ir(i)};
 palco.addEventListener('pointerdown',parar);
 const olho=new IntersectionObserver(([e])=>fluxo.classList.toggle('auto',e.isIntersecting&&!manual),{threshold:.35});olho.observe(fluxo)});
 
+// Menu: painel no celular, lista de sistemas no computador
+const menu=$('#menu'),bm=$('.abre'),sub=$('.sub');
+const abrir=v=>{bm.setAttribute('aria-expanded',v);bm.textContent=v?'Fechar':'Menu';topo.classList.toggle('aberto',v);sub.open=v};
+bm.onclick=()=>abrir(bm.getAttribute('aria-expanded')!=='true');
+menu.addEventListener('click',e=>{if(e.target.closest('a'))abrir(false)});
+document.addEventListener('click',e=>{if(!topo.contains(e.target)||(!bm.offsetParent&&!sub.contains(e.target)))abrir(false)});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&(sub.open||topo.classList.contains('aberto'))){const f=bm.offsetParent?bm:$('summary',sub);abrir(false);f.focus()}});
+
+// Endereços antigos continuam valendo
+const velho={'#assistencia':'assistencia-tecnica/','#cobranca':'cobranca/','#proximos':'a-autmo/#proximos'}[location.hash];
+if(velho&&$('#portal'))location.replace(velho);
+
 // Pedido pelo WhatsApp
-const form=$('#pedido'),extra=$('#extra'),previa=$('#previa'),aviso=$('#aviso');let quero='';
+if($('#pedido')){const form=$('#pedido'),extra=$('#extra'),previa=$('#previa'),aviso=$('#aviso');
 const texto=()=>{const t=$$('input:checked',form).map(i=>i.value),l=t.length>1?t.slice(0,-1).join(', ')+' e '+t.at(-1):t[0];
-  let m='Olá, Autmo!';if(quero)m+=` Tenho interesse em: ${quero}.`;if(l)m+=` Quero parar de ${l}.`;if(extra.value.trim())m+=' '+extra.value.trim();
+  let m='Olá, Autmo!';if(l)m+=` Quero parar de ${l}.`;if(extra.value.trim())m+=' '+extra.value.trim();
   return m==='Olá, Autmo!'?'Olá, Autmo! Quero automatizar uma tarefa da minha empresa.':m};
 const mostra=()=>{previa.textContent='Mensagem: '+texto();aviso.textContent=''};form.addEventListener('input',mostra);mostra();
-$$('[data-quero]').forEach(a=>a.onclick=()=>{quero=a.dataset.quero;mostra()});
 form.onsubmit=e=>{e.preventDefault();const n=(window.AUTMO?.whatsapp||'').replace(/\D/g,'');
   if(!n){aviso.textContent='O número do WhatsApp da Autmo ainda não foi cadastrado no site.';return}
   open(`https://wa.me/${n}?text=${encodeURIComponent(texto())}`,'_blank','noopener')};
-}
+}}
