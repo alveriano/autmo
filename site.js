@@ -31,7 +31,7 @@ if(velho&&$('#portal'))location.replace(velho);
 
 // Perguntas antes do WhatsApp. Nada é guardado: as respostas viram o texto da mensagem.
 // Sem JavaScript, todos os botões continuam abrindo o WhatsApp direto.
-const RAMOS=[['ar-condicionado','Ar-condicionado','Trabalho com ar-condicionado.'],['assistencia-tecnica','Assistência técnica','Tenho uma assistência técnica.'],['cobranca','Escola, academia ou mensalidade','Tenho um negócio com mensalidade.'],['outro','Outro ramo','Minha empresa é de outro ramo.']];
+const RAMOS=[['ar-condicionado','Ar-condicionado','Trabalho com ar-condicionado.'],['assistencia-tecnica','Assistência técnica','Tenho uma assistência técnica.'],['cobranca','Escola, academia ou mensalidade','Tenho um negócio com mensalidade.'],['agenda','Salão, barbearia ou clínica','Atendo com hora marcada.'],['outro','Outro ramo','Minha empresa é de outro ramo.']];
 const TEMPO=[['Responder mensagens','responder mensagens'],['Fazer orçamentos','fazer orçamentos'],['Organizar a agenda','organizar a agenda'],['Cobrar clientes','cobrar clientes'],['Controlar o estoque','controlar o estoque'],['Outra coisa','']];
 const COMO=[['Caderno ou papel','no caderno'],['Planilha','em planilha'],['Conversas do WhatsApp','pelas conversas do WhatsApp'],['Outro sistema','com outro sistema'],['De cabeça','de cabeça']];
 const el=(t,a={},...f)=>{const e=document.createElement(t);for(const k in a)k in e&&k!=='list'?e[k]=a[k]:e.setAttribute(k,a[k]);e.append(...f);return e};
@@ -52,7 +52,7 @@ function conversa(casa,{ramo='',quer='',fixo=false}={},direto,foco=true){
   function pinta(mexeu){const p=passos[n],tit={ramo:'Qual é o seu negócio?',tempo:'O que mais toma seu tempo?',como:'Como você resolve isso hoje?',mais:'Quer contar mais alguma coisa?'}[p];
     const h=el('h3',{className:'perg',tabIndex:-1},tit),corpo=el('div',{className:'passo'},h),pe=el('div',{className:'pe-f'});
     const segue=el('button',{type:'button',className:'bt bt-e'},'Continuar');segue.onclick=()=>vai(1);
-    if(p==='ramo'){const extra=el('div'),abre=()=>{extra.replaceChildren(campo('Qual é o ramo?','Exemplo: salão de beleza',r.ramoTx,v=>r.ramoTx=v));segue.hidden=false};segue.hidden=true;
+    if(p==='ramo'){const extra=el('div'),abre=()=>{extra.replaceChildren(campo('Qual é o ramo?','Exemplo: oficina mecânica',r.ramoTx,v=>r.ramoTx=v));segue.hidden=false};segue.hidden=true;
       const nome=t=>RAMOS.find(i=>i[1]===t)[0];
       const ops=opcoes(RAMOS.map(i=>[i[1]]),t=>nome(t)===r.ramo,(t,b)=>{r.ramo=nome(t);$$('.op',ops).forEach(o=>o.setAttribute('aria-pressed',o===b));if(r.ramo==='outro'){abre();$('input',extra).focus()}else vai(1)});
       corpo.append(ops,extra);if(r.ramo==='outro')abre();else if(r.ramo)segue.hidden=false;pe.append(segue)}

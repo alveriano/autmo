@@ -161,3 +161,4 @@ textarea{display:block;width:100%;margin-top:12px;padding:16px;font-weight:400;f
 @media(prefers-reduced-motion:no-preference){.passo{animation:entra .28s cubic-bezier(.16,1,.3,1)}@keyframes entra{from{opacity:0;transform:translateX(18px)}}}
 @media(max-width:640px){.ops{grid-template-columns:1fr;gap:8px;margin-top:16px}.op{min-height:52px}.pe-f .bt-e{width:100%}
 .caixa{width:100%;max-width:none;height:100dvh;max-height:none;margin:0;padding:18px 20px calc(20px + env(safe-area-inset-bottom))}.fechar{margin-top:0}}
+@media(min-width:700px){.ramos .outro:nth-child(odd){grid-column:1/-1}.ramos .outro:nth-child(odd) a{min-height:0}}
