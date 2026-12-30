@@ -109,4 +109,4 @@ textarea{display:block;width:100%;margin-top:12px;padding:16px;font-weight:400;f
 .troca .depois{background:#fff;color:#000;padding-inline:clamp(40px,4vw,64px) 28px;clip-path:polygon(26px 0,100% 0,100% 100%,0 100%);margin-top:-1px}
 .topo a{white-space:nowrap}@media(max-width:1000px){.topo nav{display:none}.topo .bt-p{margin-left:auto}}
 @media(max-width:900px){.sobre{grid-template-columns:1fr}.troca li{grid-template-columns:1fr;padding-top:26px}.troca li>*{padding:0}.troca .antes{padding:10px 0 20px}.troca .depois{padding:20px 20px 22px 40px;margin:0 calc(var(--p)*-1) 0 0}}
-#assistencia{margin-top:-1px;scroll-margin-top:30px}#assistencia .faixa{padding-top:0}#assistencia .palco figure:not(.cel) img{box-shadow:0 0 0 1px #3a3a3a}
+#assistencia,#cobranca{margin-top:-1px;scroll-margin-top:30px}#assistencia .faixa,#cobranca .faixa{padding-top:0}:is(#assistencia,#cobranca) .palco figure:not(.cel) img{box-shadow:0 0 0 1px #3a3a3a}

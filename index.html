@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Autmo | Automações com IA</title>
-<meta name="description" content="Sistemas e automações com IA para empresas que fazem o mesmo trabalho todo dia. Teste grátis os sistemas para ar-condicionado e assistência técnica.">
+<meta name="description" content="Sistemas e automações com IA para empresas que fazem o mesmo trabalho todo dia. Teste grátis os sistemas para ar-condicionado, assistência técnica e cobrança mensal.">
 <meta property="og:title" content="Você repete. A Autmo automatiza.">
 <meta property="og:description" content="Sistemas e automações com IA para a sua empresa.">
 <meta property="og:image" content="https://alveriano.github.io/autmo/img/compartilhar.png">
@@ -14,7 +14,7 @@
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 200'%3E%3Crect width='200' height='200'/%3E%3Cpath d='M92 42H116L74 158H40ZM121 56L160 158H126L104 100Z' fill='%23fff'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400..700&display=swap">
-<link rel="stylesheet" href="estilo.css?v=2">
+<link rel="stylesheet" href="estilo.css?v=3">
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
@@ -107,12 +107,36 @@
   </div>
 </section>
 
+<section class="claro" id="cobranca">
+  <div class="faixa">
+    <div class="cab"><h2>Sistema de cobrança mensal</h2>
+    <p>Para escolas, academias e quem recebe todo mês. Ele mostra quem cobrar hoje e deixa a mensagem pronta.</p></div>
+    <div class="fluxo">
+      <div class="trilho" role="tablist" aria-label="Etapas do sistema de cobrança mensal">
+        <button role="tab" id="c0" aria-controls="palco3" aria-selected="true"><b>Calendário</b><span>Dono</span></button>
+        <button role="tab" id="c1" aria-controls="palco3" aria-selected="false" tabindex="-1"><b>Mensagem</b><span>Atendimento</span></button>
+        <button role="tab" id="c2" aria-controls="palco3" aria-selected="false" tabindex="-1"><b>Pix</b><span>Cliente</span></button>
+        <button role="tab" id="c3" aria-controls="palco3" aria-selected="false" tabindex="-1"><b>Pagamento</b><span>Atendimento</span></button>
+        <button role="tab" id="c4" aria-controls="palco3" aria-selected="false" tabindex="-1"><b>Resultado</b><span>Dono</span></button>
+      </div>
+      <div class="palco" id="palco3" role="tabpanel" aria-labelledby="c0" tabindex="0">
+        <figure class="on"><img src="img/cobranca-calendario.webp" width="1800" height="1125" loading="lazy" alt="Calendário do mês com os dias pagos, a receber e atrasados em cores diferentes"><figcaption>O calendário mostra quem pagou, quem vence e quem atrasou. A lista de quem cobrar hoje vem junto.</figcaption></figure>
+        <figure class="cel"><img src="img/cobranca-mensagem.webp" width="760" height="1648" loading="lazy" alt="Mensagem de cobrança pronta no celular, com o valor de R$ 133,12 e o Pix copia e cola"><figcaption>A mensagem abre pronta, com o valor certo e o Pix copia e cola. Você confere e envia pelo WhatsApp.</figcaption></figure>
+        <figure class="cel"><img src="img/cobranca-pix.webp" width="760" height="1648" loading="lazy" alt="Página de cobrança no celular com QR code do Pix e valor de R$ 133,12"><figcaption>O QR code já sai com o valor. O dinheiro cai direto na conta da empresa, sem passar pela Autmo.</figcaption></figure>
+        <figure><img src="img/cobranca-pagamento.webp" width="1800" height="1125" loading="lazy" alt="Janela para registrar um pagamento de R$ 112,90 feito por Pix"><figcaption>Quando o dinheiro cair no banco, é só confirmar. O sistema calcula multa e juros e faz o recibo.</figcaption></figure>
+        <figure><img src="img/cobranca-resultado.webp" width="1800" height="1125" loading="lazy" alt="Relatório com o valor recebido e o que ainda falta receber"><figcaption>O dono acompanha quanto entrou, quanto falta receber e quem está devendo.</figcaption></figure>
+      </div>
+    </div>
+    <div class="fecha"><p>Também cuida de planos, cobranças avulsas, importação de clientes por planilha e acesso separado para a equipe. As telas usam dados de exemplo.</p>
+    <a class="bt bt-e" href="https://alveriano.github.io/demonstracao-cobranca/" target="_blank" rel="noopener">Testar este sistema grátis</a></div>
+  </div>
+</section>
+
 <!-- PRÓXIMOS SISTEMAS: para incluir outro, copie um <li> inteiro. -->
 <section class="escuro" id="proximos">
   <div class="faixa">
     <div class="cab"><h2>Os próximos sistemas</h2><p>Já estão no plano. Se um deles serve para você, avise e ele passa na frente.</p></div>
     <ul class="lista">
-      <li><h3>Cobrança automática</h3><ol><li>Conta perto de vencer</li><li>Cliente é lembrado</li><li>Pagamento registrado</li></ol><a href="#contato" data-quero="Cobrança automática">Quero este</a></li>
       <li><h3>Agenda com horário marcado</h3><ol><li>Cliente escolhe a hora</li><li>Recebe o lembrete</li><li>Confirma presença</li></ol><a href="#contato" data-quero="Agenda com horário marcado">Quero este</a></li>
       <li class="seu"><h3>O sistema da sua empresa</h3><ol><li>Você conta a rotina</li><li>A Autmo monta</li><li>A tarefa anda sozinha</li></ol><a href="#contato" data-quero="Um sistema para a minha empresa">Quero este</a></li>
     </ul>
@@ -135,7 +159,7 @@
     <h2>Dúvidas comuns</h2>
     <div>
       <details open><summary>Preciso instalar alguma coisa?</summary><p>Não. O sistema abre no navegador do computador e do celular.</p></details>
-      <details><summary>O teste grátis pede cadastro?</summary><p>Não. Você abre o link e escolhe se quer ver como dono, atendimento ou técnico. Os dados são inventados e ficam só no seu navegador.</p></details>
+      <details><summary>O teste grátis pede cadastro?</summary><p>Não. Você abre o link e escolhe se quer ver como dono ou como alguém da equipe. Os dados são inventados e ficam só no seu navegador.</p></details>
       <details><summary>Todo mundo da equipe vê tudo?</summary><p>Não. No sistema de ar&#8209;condicionado, cada acesso mostra uma parte. O técnico vê as visitas dele, e só o dono vê tudo.</p></details>
       <details><summary>Minha empresa é de outro ramo. Serve?</summary><p>Se existe uma tarefa que se repete, vale a conversa. A Autmo diz se dá para automatizar antes de montar qualquer coisa.</p></details>
       <details><summary>Atende fora de Ponta Grossa?</summary><p>Sim. O atendimento é feito à distância para todo o Brasil.</p></details>
