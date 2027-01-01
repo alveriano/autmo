@@ -162,3 +162,22 @@ textarea{display:block;width:100%;margin-top:12px;padding:16px;font-weight:400;f
 @media(max-width:640px){.ops{grid-template-columns:1fr;gap:8px;margin-top:16px}.op{min-height:52px}.pe-f .bt-e{width:100%}
 .caixa{width:100%;max-width:none;height:100dvh;max-height:none;margin:0;padding:18px 20px calc(20px + env(safe-area-inset-bottom))}.fechar{margin-top:0}}
 @media(min-width:700px){.ramos .outro:nth-child(odd){grid-column:1/-1}.ramos .outro:nth-child(odd) a{min-height:0}}
+
+/* Mensagens de cobrança */
+#mensagens .faixa{padding-top:clamp(52px,6vw,88px)}
+.abre-g .faixa{padding-top:clamp(120px,12vw,170px);padding-bottom:clamp(56px,6vw,96px)}.abre-g h1{max-width:13em;font-size:clamp(40px,5.4vw,80px)}.abre-g .acoes{margin-top:30px}.abre-g p{margin-top:24px;max-width:34em;font-size:clamp(17px,1.45vw,21px);color:#d6d6d6}
+#mensagens h2{font-size:clamp(28px,3vw,42px)}.sobre-f{margin-top:12px;color:#4a4a4a}
+.campos{display:grid;grid-template-columns:repeat(3,1fr);gap:22px 20px;margin-top:28px}.campos label{font-weight:700;font-size:16px}
+.campos input,.campos select{display:block;width:100%;height:52px;margin-top:8px;padding:0 14px;font:400 17px/1.2 "Space Grotesk","SG local",system-ui,sans-serif;color:#000;background:#fff;border:2px solid #000;border-radius:0;-webkit-appearance:none;appearance:none}
+.campos select{background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='9'%3E%3Cpath d='M1 1l6 6 6-6' fill='none' stroke='%23000' stroke-width='2'/%3E%3C/svg%3E") right 18px center no-repeat;padding-right:44px}.campos ::placeholder{color:#666;opacity:1}
+.msgs{margin-top:clamp(48px,6vw,88px)}
+.msg{display:grid;grid-template-columns:1fr 1.5fr;gap:20px clamp(32px,6vw,96px);padding:clamp(28px,3vw,44px) 0;border-top:2px solid #000}
+.quando p{margin-top:10px;color:#4a4a4a;max-width:24em}
+.balao{background:#f1f1f1;padding:clamp(22px,2.4vw,34px);clip-path:polygon(0 0,calc(100% - 26px) 0,100% 26px,100% 100%,0 100%)}
+.texto{white-space:pre-line;font-size:18px;line-height:1.5;padding-right:16px;overflow-wrap:anywhere}.texto mark{background:#fff;color:#000;padding:1px 4px}
+.usar{display:flex;flex-wrap:wrap;gap:10px 22px;margin-top:22px}.usar .copia{min-width:132px}.usar .bt{min-height:48px}
+.aviso{position:fixed;z-index:15;left:50%;bottom:20px;transform:translateX(-50%);width:max-content;max-width:calc(100vw - 32px);background:#000;color:#fff;padding:14px 22px;border:1px solid #fff}.aviso:empty{display:none}
+.cuidados{display:grid;grid-template-columns:1fr 1fr;gap:clamp(32px,4vw,60px) clamp(32px,6vw,96px);margin-top:clamp(36px,5vw,72px)}.cuidados p{margin-top:12px;color:#c9c9c9;max-width:34em}.cuidados a,details p a,.fecha p a{text-underline-offset:4px}
+.guia-fim .acoes{margin-top:30px}.guia-fim .duas{align-items:center}.guia-fim img{border-radius:10px;box-shadow:0 0 0 1px #d4d4d4}.nota{margin-top:24px;color:#a3a3a3;font-size:16px}
+@media(max-width:900px){.campos{grid-template-columns:1fr 1fr}.msg{grid-template-columns:1fr}}
+@media(max-width:640px){.cuidados{grid-template-columns:1fr}.campos{gap:18px 12px}.campos label{grid-column:1/-1}.campos label:nth-child(4),.campos label:nth-child(5){grid-column:auto}.texto{font-size:17px}.usar .copia{flex:1}}
